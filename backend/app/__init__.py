@@ -1,0 +1,1 @@
+"""ReceiptLedger FastAPI backend package."""
